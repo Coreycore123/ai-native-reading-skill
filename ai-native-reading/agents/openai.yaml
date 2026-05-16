@@ -1,0 +1,5 @@
+interface:
+  display_name: "AI Native Reading"
+  short_description: "Use AI to scan, sample-read, concept-dive, select passages, and verify understanding."
+  default_prompt: "Use $ai-native-reading to help me read a dense book or source without replacing reading with a generic summary."
+
